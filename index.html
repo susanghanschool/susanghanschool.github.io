@@ -35,12 +35,20 @@ nav{display:flex;margin-left:auto;overflow-x:auto;scrollbar-width:none}nav a{fle
 .now{background:var(--sun);color:#14202b;padding:20px max(4vw,18px)}.now .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px}.now p{font-size:1.2rem;font-weight:600}.bt{display:flex;flex-wrap:wrap;gap:10px}
 </style>
 <header><a class="logo" href="#top" aria-label="수상한청춘학교 처음으로"><img src="img/w/logo.png" alt="실버문화복합공간 수상한 청춘학교" width="150"></a>
-<nav aria-label="메뉴"><a href="#insta">학교 소식</a><a href="#apply">10기 모집</a><a href="#class">강좌</a><a href="#about">학교 소개</a><a href="#space">공간</a><a href="#board">게시판</a><a href="#visit">오시는 길</a></nav>
+<nav aria-label="메뉴"><a href="#insta">학교 소식</a><a href="#apply">10기 모집</a><a href="#class">강좌</a><a href="#about">학교 소개</a><a href="#space">공간</a><a href="#press">언론</a><a href="#board">게시판</a><a href="#visit">오시는 길</a></nav>
 <button id="size" type="button" aria-pressed="false">글자 크게</button></header>
 <main id="top">
 <section class="top"><div class="hero"><img src="img/hero.jpg" alt="9기 종강파티 현수막을 들고 다 함께 찍은 단체사진"><div><h1>내일이 기대되는 하루</h1><p>제천시 덕산·수산·한수면 어르신들의 놀이터이자 쉼터, 그리고 배움터입니다.</p></div></div>
 <a class="reel" href="https://www.instagram.com/susangschool/reel/DhPZhk8PALN/" target="_blank" rel="noopener"><b><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>인스타그램 새 영상</b><img src="img/swing.jpg" alt="나무 그늘에서 그네를 타는 어르신들"><span class="h">2026년 하반기 이야기</span><span>춤추고 노래하고, 걷고 두드리며 9기 수업을 함께했습니다. <u>영상 보기</u></span></a></section>
 <section class="now" aria-label="10기 신청"><div class="in"><p>10기 신청을 받고 있습니다. 수강료와 점심 식사가 무료입니다.</p><div class="bt"><a class="btn" href="#apply">신청 방법 보기</a><a class="btn w" href="tel:043-644-0889">전화 043-644-0889</a></div></div></section>
+<style>
+.film{background:var(--navy);color:#fff}.film .in{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);gap:24px 48px;align-items:center}.film p{margin-top:14px;font-size:1.1rem}
+.pl{display:block;position:relative;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#0f161d}.pl img,.pl iframe{position:absolute;inset:0;width:100%;height:100%;border:0;object-fit:cover}.pl .go{position:absolute;left:50%;top:50%;translate:-50% -50%;width:76px;height:76px;border-radius:50%;background:#fff;color:#14202b;display:grid;place-items:center;box-shadow:0 2px 14px #0006}.pl .go svg{width:34px;height:34px;margin-left:5px}.pl:hover .go{background:var(--sun)}
+.press .cs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px 28px;margin-top:34px}.press article{display:flex;flex-direction:column}.press .th{display:block;position:relative;width:100%;aspect-ratio:16/10;border-radius:6px;overflow:hidden;padding:0;border:0;max-width:none;background:var(--line)}.press .th img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}.press .th .go{width:58px;height:58px}.press .th .go svg{width:26px;height:26px}
+.press .src{margin-top:14px;font-size:.92rem;color:var(--soft)}.press .src b{color:var(--ink);font-weight:600;margin-right:.6em}.press h3{margin:4px 0 6px;font-size:1.32rem;text-wrap:balance}.press article p{font-size:1rem;line-height:1.6}.press .ln{margin-top:auto;padding-top:12px;display:flex;flex-wrap:wrap;gap:4px 20px}.press .ln a,.press .ln button{font:600 1rem 'IBM Plex Sans KR',sans-serif;color:inherit;background:none;border:0;padding:8px 0;text-decoration:underline;text-underline-offset:4px;cursor:pointer;width:auto;display:inline}.press .ln .zm::after{content:none}.press .th.zm::after{content:"지면 보기"}
+@media(max-width:900px){.film .in{grid-template-columns:minmax(0,1fr)}.press .cs{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.press .cs{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band film" id="film"><div class="in"><a class="pl" data-v="1UBVdiVbi8w" data-t="수상한청춘학교 대표영상" href="https://www.youtube.com/watch?v=1UBVdiVbi8w" target="_blank" rel="noopener" aria-label="수상한청춘학교 대표영상 재생"><img src="https://i.ytimg.com/vi/1UBVdiVbi8w/maxresdefault.jpg" data-f="img/w/84.jpg" alt=""><span class="go"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l16 9-16 9z"/></svg></span></a><div><h2>나이 드는 것이 두렵지 않습니다</h2><p>수상한청춘학교 대표영상입니다. 우리 학교를 영상으로 만나 보세요.</p></div></div></section>
 
 <style>
 .hd{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 32px;margin-bottom:32px}.hd p{margin-top:10px;color:var(--soft)}
@@ -138,7 +146,18 @@ dl{margin:0}dl div{display:grid;grid-template-columns:7.6em minmax(0,1fr);gap:0 
 .bx{padding:4px 0 28px;display:grid;gap:14px}.bx p{white-space:pre-line}.ims{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px;align-items:start}.ims img{border-radius:4px;max-width:760px}.vl{display:flex;flex-wrap:wrap;gap:10px}
 @media(max-width:700px){#bd summary{grid-template-columns:auto minmax(0,1fr)}#bd summary b{grid-column:1/-1;grid-row:2}}
 </style>
-<section class="band" id="board"><div class="in"><h2>게시판</h2><p style="margin-top:10px">지난 공지와 행사, 언론에 나온 이야기입니다. 제목을 누르면 내용이 열립니다.</p><div class="ft" id="ft"></div><div id="bd"></div></div></section>
+<section class="band press" id="press"><div class="in"><h2>언론이 만난 우리 학교</h2><p style="margin-top:10px">뉴스와 신문, 잡지에 나온 수상한청춘학교 이야기입니다.</p><div class="cs">
+<article><a class="th pl" data-v="diMBfxDmBUo" data-t="“나이 잊고 활력 찾았죠”" href="https://www.youtube.com/watch?v=diMBfxDmBUo" target="_blank" rel="noopener" aria-label="“나이 잊고 활력 찾았죠” 영상 재생"><img src="https://i.ytimg.com/vi/diMBfxDmBUo/maxresdefault.jpg" data-f="img/dance.jpg" alt="" loading="lazy"><span class="go"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l16 9-16 9z"/></svg></span></a><div class="src"><b>YTN</b>2024. 3. 2.</div><h3>“나이 잊고 활력 찾았죠”</h3><p>“여기는 나이가 없습니다. 65세만 되면 무조건 학생이야.” 우리 학생의 한마디가 전국 뉴스에 나왔습니다.</p><div class="ln"><a href="https://www.youtube.com/watch?v=diMBfxDmBUo" target="_blank" rel="noopener">유튜브에서 보기</a><a href="https://www.ytn.co.kr/_ln/0115_202403020830434744" target="_blank" rel="noopener">기사로 읽기</a></div></article>
+<article><button type="button" class="th zm" data-set="32,33,34,35,36" data-t="푸른제천, 수상한 청춘학교를 가다" aria-label="수상한 청춘학교를 가다 지면 크게 보기"><img src="img/w/pr3.jpg" alt="" loading="lazy"></button><div class="src"><b>푸른제천</b>2026년 5월호</div><h3>수상한 청춘학교를 가다</h3><p>친구도 많이 사귀고, 학교 오는 것이 마냥 즐겁다는 학생들. 제천시 소식지가 학교를 찾아와 그 이야기를 담았습니다.</p><div class="ln"><button type="button" class="zm" data-set="32,33,34,35,36" data-t="푸른제천, 수상한 청춘학교를 가다">지면으로 읽기 (5쪽)</button></div></article>
+<article><a class="th pl" data-v="iJU22FfRqQo" data-t="나의 첫 그림책" href="https://www.youtube.com/watch?v=iJU22FfRqQo" target="_blank" rel="noopener" aria-label="나의 첫 그림책 영상 재생"><img src="https://i.ytimg.com/vi/iJU22FfRqQo/maxresdefault.jpg" data-f="img/w/43.jpg" alt="" loading="lazy"><span class="go"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l16 9-16 9z"/></svg></span></a><div class="src"><b>CCS 충북방송</b>2024. 7. 22.</div><h3>나의 첫 그림책</h3><p>예순다섯이 넘었지만 처음 하는 일이 많습니다. 학생들이 첫 그림책을 펴낸 이야기입니다.</p><div class="ln"><a href="https://www.youtube.com/watch?v=iJU22FfRqQo" target="_blank" rel="noopener">유튜브에서 보기</a></div></article>
+<article><a class="th pl" data-v="kf0Fhv7piYA" data-t="“노년을 의미있게”" href="https://www.youtube.com/watch?v=kf0Fhv7piYA" target="_blank" rel="noopener" aria-label="“노년을 의미있게” 영상 재생"><img src="https://i.ytimg.com/vi/kf0Fhv7piYA/maxresdefault.jpg" data-f="img/health.jpg" alt="" loading="lazy"><span class="go"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l16 9-16 9z"/></svg></span></a><div class="src"><b>CCS 충북방송</b>2024. 2. 27.</div><h3>“노년을 의미있게”</h3><p>“10년은 젊어진 것 같아요.” 배우는 재미에 푹 빠진 학생들을 만나 봅니다.</p><div class="ln"><a href="https://www.youtube.com/watch?v=kf0Fhv7piYA" target="_blank" rel="noopener">유튜브에서 보기</a></div></article>
+<article><button type="button" class="th zm" data-set="jr1,jr2,jr3,jr4,jr5,jr6" data-t="봉화재사람들, 일본 돌봄시설 연수보고" aria-label="일본 돌봄시설 연수보고 지면 크게 보기"><img src="img/w/pr2.jpg" alt="" loading="lazy"></button><div class="src"><b>봉화재사람들</b>2025. 3. ~ 2026. 1.</div><h3>일본 돌봄시설 연수보고</h3><p>어르신을 언제까지 낯선 곳으로 보내야 할까. 그 답을 찾아 일본에 다녀온 기록, 여섯 편을 모았습니다.</p><div class="ln"><button type="button" class="zm" data-set="jr1,jr2,jr3,jr4,jr5,jr6" data-t="봉화재사람들, 일본 돌봄시설 연수보고">지면으로 읽기 (6쪽)</button></div></article>
+<article><a class="th" href="https://vop.co.kr/A00001641010.html" target="_blank" rel="noopener" aria-label="덕산 어르신들의 천국 ‘파란’과 ‘수상한 청춘학교’ 기사 읽기"><img src="img/study.jpg" alt="" loading="lazy"></a><div class="src"><b>민중의소리</b></div><h3>덕산 어르신들의 천국 ‘파란’과 ‘수상한 청춘학교’</h3><p>누가, 왜 이 학교를 만들었을까요? 학교를 만든 사람들과 수업 풍경을 담았습니다.</p><div class="ln"><a href="https://vop.co.kr/A00001641010.html" target="_blank" rel="noopener">기사 읽기</a></div></article>
+<article><a class="th" href="https://blog.naver.com/ekeeper21/223442064271" target="_blank" rel="noopener" aria-label="수상한 청춘학교 인터뷰 인터뷰 읽기"><img src="img/rest.jpg" alt="" loading="lazy"></a><div class="src"><b>마을 의사의 블로그</b>2024. 5. 10.</div><h3>수상한 청춘학교 인터뷰</h3><p>학교는 어떻게 생겨났고 무엇을 배울까요? 마을 의사가 묻고 글로 남겼습니다.</p><div class="ln"><a href="https://blog.naver.com/ekeeper21/223442064271" target="_blank" rel="noopener">인터뷰 읽기</a></div></article>
+<article><button type="button" class="th zm" data-set="47,46,48,49" data-t="봉화재사람들, 개관부터 1기 발표회까지" aria-label="개관부터 1기 발표회까지 지면 크게 보기"><img src="img/w/pr1.jpg" alt="" loading="lazy"></button><div class="src"><b>봉화재사람들</b>2022 ~ 2023년</div><h3>개관부터 1기 발표회까지</h3><p>손님과 주민 100여 명이 함께한 개관식부터 첫 발표회, 교장 인터뷰까지. 학교가 시작된 이야기입니다.</p><div class="ln"><button type="button" class="zm" data-set="47,46,48,49" data-t="봉화재사람들, 개관부터 1기 발표회까지">지면으로 읽기 (4쪽)</button></div></article>
+<article><a class="th pl" data-v="uu6Bz6jW5Uo" data-t="수상한청춘학교 개관식" href="https://www.youtube.com/watch?v=uu6Bz6jW5Uo" target="_blank" rel="noopener" aria-label="수상한청춘학교 개관식 영상 재생"><img src="https://i.ytimg.com/vi/uu6Bz6jW5Uo/maxresdefault.jpg" data-f="img/w/81.jpg" alt="" loading="lazy"><span class="go"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3l16 9-16 9z"/></svg></span></a><div class="src"><b>제천뉴스윈</b>2022. 12. 6.</div><h3>수상한청춘학교 개관식</h3><p>학교가 처음 문을 연 날, 그 현장을 영상으로 봅니다.</p><div class="ln"><a href="https://www.youtube.com/watch?v=uu6Bz6jW5Uo" target="_blank" rel="noopener">유튜브에서 보기</a></div></article>
+</div></div></section>
+<section class="band" id="board"><div class="in"><h2>게시판</h2><p style="margin-top:10px">지난 공지와 행사, 모집 안내입니다. 제목을 누르면 내용이 열립니다.</p><div class="ft" id="ft"></div><div id="bd"></div></div></section>
 <style>
 #visit{background:var(--sun);color:#14202b}#visit .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px 48px}#visit p{font-size:1.2rem;font-weight:500;margin-top:14px}.tel{display:block;font:600 clamp(36px,5vw,58px)/1.2 Hahmlet,serif;text-decoration:none;white-space:nowrap;margin-bottom:12px}
 footer{background:#14202b;color:#fff;padding:32px max(4vw,18px);font-size:.92rem}footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px}footer a{margin-left:18px}footer span:last-child a:first-child{margin-left:0}
@@ -180,10 +199,8 @@ const B=[
 ['2026-09-07','공지','수상한청춘학교 소개영상','',[],[yt('1UBVdiVbi8w','소개영상 보기')]],
 ['2026-08-25','행사','찾아오는 문화공연, 성악앙상블 콰트로','충북문화재단이 주관하고 사회적협동조합파란 수상한청춘학교가 주최하는 공연입니다. 성악공연팀이 덕산으로 찾아옵니다. 멋진 공연 함께 봐요!',[10]],
 ['2026-05-14','행사','2026년 봄축제 안내','2026년 수상한청춘학교 봄축제를 진행합니다! 누구나 올 수 있으니, 편하게 와서 구경하고 가세요.',[8]],
-['2026-05','언론','푸른제천 2026년 5월호, 수상한 청춘학교를 가다','제천시 소식지 「푸른제천」에 학교 이야기가 실렸습니다.',R(32,36)],
 ['2026-03','공지','2026년 사업계획 및 예산안','2026년도 사회적협동조합파란 사업계획서 및 예산안입니다.',[]],
 ['2026-03','공지','2025년 결산보고서','2025년도 사회적협동조합파란 세입세출 결산보고서입니다.',[]],
-['2026-01-28','언론','봉화재사람들, 일본 돌봄시설 연수보고','사회적협동조합파란이 일본 돌봄시설을 다녀와 봉화재사람들에 연재한 연수보고입니다. 2025년 3월 제26호부터 2026년 1월 제31호까지 여섯 번에 걸쳐 실렸습니다.\n지면을 누르면 크게 볼 수 있습니다.',['jr1','jr2','jr3','jr4','jr5','jr6']],
 ['2025-12-12','공지','한글반 산문집 출판기념회','2022년 11월 수상한청춘학교가 개관하면서 지역의 어르신들이 “ㄱ, ㄴ”부터 배우기 시작하여 단어를 쓰고 문장을 쓰면서 자신의 감정을 표현하고 시를 쓰기 시작했습니다. 우리끼리 보고 울고 웃고 감동받기엔 글이 너무 아까워 출판을 하게 되었습니다.\n\n“가난해서, 여자여서, 먹고 살기 바빠서” 글을 배우지 못하신 어르신들의 삶의 희로애락이 다 담겨 있습니다. 하루하루가 힘겨운 이들에게 한글반 학생들의 삶의 이야기가 위로가 되고 힘이 되길 바랍니다.\n\n한글반 학생분들의 산문집 출판을 축하드립니다. 대단한 일을 해내신 겁니다!',[42,43,44]],
 ['2025-12-07','행사','충북도민 합창페스티벌','2025년 충북도민 합창페스티벌이 성황리에 마무리되었습니다. 감사합니다!',R(1,4),[yt('cHhsPF1R0M8','공연영상 1'),yt('RO7TlbB09is','공연영상 2'),yt('pGnKcZjKg64','공연영상 3'),yt('LS_QZQJy7HA','공연영상 4')]],
 ['2025-12-06','행사','합창페스티벌 참여 안내','수상한청춘학교의 합창반이 2025년 충북도민 합창페스티벌에 참여하게 되었습니다! 많은 응원과 관심 부탁드립니다.',[58]],
@@ -191,26 +208,19 @@ const B=[
 ['2025-11-13','공지','가을소풍을 다녀왔습니다','',[53,54,55]],
 ['2025-06','모집','2025년 7기 운영 안내',J,[56,57]],
 ['2025-05-17','행사','2025년 수상한청춘학교 봄축제','학생들이 만들고 준비한 봄축제입니다. 덕산전통시장 야외무대에서 음식, 전시, 판매, 공연이 열렸습니다.',[41,38,40,37,39]],
-['2025-03-17','언론','덕뿌네공방, 수업기록영상','',[],[yt('dPyOhJVSjpg')]],
+['2025-03-17','행사','덕뿌네공방, 수업기록영상','덕뿌네공방에서 함께한 수업을 기록한 영상입니다.',[],[yt('dPyOhJVSjpg')]],
 ['2024-12','모집','2025년 6기 운영 안내',J,[78]],
-['2024-07-22','언론','CCS 종합뉴스, 제천 수상한청춘학교 노인들 첫 그림책 출간','65세가 넘었지만 처음 하는 일들이 많다며 청춘의 열정을 불태우는 학생들이 첫 그림책을 냈습니다.',[],[yt('iJU22FfRqQo','뉴스 보기')]],
 ['2024-07-15','행사','오픈 인문학 강좌','수상한청춘학교 학생이 아니어도 누구나 들을 수 있는 오픈 강좌입니다! 아름다운 마무리, 가치 있는 삶에 대한 고민을 함께 해봅시다!',[77]],
 ['2024-06','모집','2024년 5기 운영 안내',J,[16,17,18]],
-['2024-05-10','언론','마을 의사의 블로그, 수상한 청춘학교 인터뷰','학교가 생긴 이야기와 강좌를 소개한 인터뷰입니다.',[],[['https://blog.naver.com/ekeeper21/223442064271','블로그에서 읽기']]],
-['2024-03-02','언론','YTN, “나이 잊고 활력 찾았죠”','',[],[yt('diMBfxDmBUo','뉴스 보기'),['https://www.ytn.co.kr/_ln/0115_202403020830434744','기사 읽기']]],
-['2024-02-27','언론','CCS 충북방송, “노년을 의미있게”','',[],[yt('kf0Fhv7piYA','뉴스 보기')]],
 ['2023-12-15','행사','수상한 청춘학교 3기 발표회','작품 전시와 댄스, 합창, 텅드럼 공연을 함께한 세 번째 발표회입니다.',[9]],
 ['2023-12','모집','2024년 4기 운영 안내',J,[6,7]],
 ['2023-10-20','행사','제2회 수물수물 힐링 콘서트','충주탄금공원 야외공연장에서 열린 콘서트입니다.',[79]],
 ['2023-10-16','행사','선배시민들이 후배시민과 함께하는 인문학교육','10월부터 “청춘학교 인문학”이 시작됩니다!\n수상한청춘학교 학생들은 7월부터 약 두 달 반 동안 선배시민교육을 통해 노인의 사회적 위치와 역할을 알아보고, 나는 누구인지 생각해보는 교육을 받았습니다. 이제부터는 다양한 인문학교육을 통해 지역의 후배시민들과 교류하며, 돌봄의 대상에서 돌봄의 주체인 선배시민으로 거듭나는 밑거름을 준비해 보려고 합니다.',[5]],
 ['2023-10-10','행사','청주공예비엔날레 현장학습','그림과 이야기반과 생활도자기반이 함께 청주공예비엔날레로 현장학습을 갔습니다. 교실에서의 배움이 더 넓어지고 힐링의 시간이 되기를 기대합니다.\n남제천농협에서 45인승 차량을 저렴하게 빌릴 수 있도록 도와주셨습니다. 감사합니다!',[11]],
 ['2023-09-25','행사','심폐소생술 교육','오후 1시 30분부터 4시 30분까지 학교에서 심폐소생술을 배웠습니다.',[52]],
-['2022-12-06','언론','제천뉴스원, 수상한청춘학교 개관식','',[],[yt('uu6Bz6jW5Uo','뉴스 보기')]],
-['','언론','민중의소리, 덕산 어르신들의 천국 ‘파란’과 ‘수상한 청춘학교’','학교를 만든 사람들과 수업 풍경을 담은 기사입니다.',[],[['https://vop.co.kr/A00001641010.html','기사 읽기']]],
-['','언론','봉화재사람들, 개관부터 1기 발표회까지','봉화재사람들에 실린 개관 소식과 1기 발표회, 교장 인터뷰입니다.',[46,47,48,49]],
 ['','행사','4160 합창단 음원','4160시민합창 ‘세월의 울림’ 연습을 위한 음원 안내입니다.',[50]]];
 let F='전체';const fd=d=>{const [y,m,x]=d.split('-');return d?`${y}. ${+m}.${x?` ${+x}.`:''}`:''};
-const bd=()=>{$('ft').innerHTML=['전체','공지','행사','언론','모집'].map(c=>`<button type="button" aria-pressed="${c===F}" data-c="${c}">${c} ${c==='전체'?B.length:B.filter(b=>b[1]===c).length}</button>`).join('');
+const bd=()=>{$('ft').innerHTML=['전체','공지','행사','모집'].map(c=>`<button type="button" aria-pressed="${c===F}" data-c="${c}">${c} ${c==='전체'?B.length:B.filter(b=>b[1]===c).length}</button>`).join('');
 $('bd').innerHTML=B.filter(b=>F==='전체'||b[1]===F).map(([d,c,t,x,im=[],ln=[]])=>`<details><summary><span>${c==='모집'?'학기별 모집':c==='언론'?'언론 속 학교':c}</span><span>${fd(d)}</span><b>${t}</b></summary><div class="bx">${x?`<p>${x}</p>`:''}${ln.length?`<div class="vl">${ln.map(([u,l])=>`<a class="btn p" href="${u}" target="_blank" rel="noopener">${l}</a>`).join('')}</div>`:''}${im.length?`<div class="ims">${im.map((n,i)=>`<button type="button" class="zm" aria-label="${t} 사진 ${i+1} 크게 보기"><img src="img/w/${n}.jpg" alt="${t} ${i+1}" loading="lazy"></button>`).join('')}</div>`:''}</div></details>`).join('')};
 $('ft').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;F=b.dataset.c;bd();$('ft').querySelector('[aria-pressed=true]').focus()});bd();
 const b=$('size'),set=v=>{document.documentElement.classList.toggle('big',v);b.setAttribute('aria-pressed',v);b.textContent=v?'글자 보통':'글자 크게'};let v=false;try{v=localStorage.getItem('big')==='1'}catch{}set(v);b.addEventListener('click',()=>{v=!v;set(v);try{localStorage.setItem('big',v?'1':'0')}catch{}});
@@ -225,7 +235,11 @@ q('lbz').addEventListener('click',()=>{const tall=I.naturalHeight>I.naturalWidth
 q('lbp').addEventListener('click',()=>n>0&&go(n-1));q('lbx').addEventListener('click',()=>n<a.length-1&&go(n+1));q('lbc').addEventListener('click',()=>L.close());
 L.addEventListener('keydown',e=>{if(big)return;if(e.key==='ArrowLeft'&&n>0)go(n-1);if(e.key==='ArrowRight'&&n<a.length-1)go(n+1)});
 L.addEventListener('close',()=>{document.documentElement.style.overflow='';from&&from.focus()});
-document.addEventListener('click',e=>{const b=e.target.closest('.zm');if(!b)return;from=b;a=[...(b.closest('.ims')||b.parentElement).querySelectorAll('.zm img')];document.documentElement.style.overflow='hidden';L.showModal();go(a.indexOf(b.querySelector('img')))});
+document.addEventListener('click',e=>{const b=e.target.closest('.zm');if(!b)return;from=b;a=b.dataset.set?b.dataset.set.split(',').map((x,i)=>({src:`img/w/${x}.jpg`,alt:`${b.dataset.t} ${i+1}쪽`})):[...(b.closest('.ims')||b.parentElement).querySelectorAll('.zm img')];document.documentElement.style.overflow='hidden';L.showModal();go(b.dataset.set?0:a.indexOf(b.querySelector('img')))});
 const o=document.querySelector('#org img');if(o){const b=document.createElement('button');b.type='button';b.className='zm';b.style.maxWidth='none';o.replaceWith(b);b.append(o);b.setAttribute('aria-label','조직도 크게 보기')}}
+
+{const on=/github\.io$|susanghanschool\.com$/.test(location.hostname);
+document.querySelectorAll('.pl img').forEach(i=>{const f=()=>{if(i.dataset.f){i.src=i.dataset.f;delete i.dataset.f}};i.addEventListener('error',f);if(i.complete&&!i.naturalWidth&&i.loading!=='lazy')f()});
+if(on)document.addEventListener('click',e=>{const a=e.target.closest('a.pl');if(!a||e.ctrlKey||e.metaKey)return;e.preventDefault();const d=document.createElement('div');d.className=a.className;const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${a.dataset.v}?autoplay=1&rel=0`;f.title=a.dataset.t;f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';d.append(f);a.replaceWith(d);f.focus()})}
 </script>
 </body></html>
