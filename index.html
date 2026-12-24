@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8">
+<title>수상한청춘학교</title>
+<meta name="description" content="충북 제천시 덕산면의 실버문화복합공간 수상한청춘학교 홈페이지입니다. 강좌와 시간표, 신청 안내, 학교 소식을 전합니다.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;600&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121a22);--ink:light-dark(#14202b,#eef3f7);--soft:light-dark(#41505d,#b9c6d1);--navy:light-dark(#17466f,#143c60);--pur:#6b2a72;--sun:#f2b632;--lil:light-dark(#f3ecf4,#2a1f2e);--line:light-dark(#d5dde3,#33424f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{font-size:18px;scroll-padding-top:80px;scroll-behavior:smooth}html.big{font-size:22px}
+body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.7 'IBM Plex Sans KR','Malgun Gothic',sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+h1,h2,.h{font-family:Hahmlet,'Nanum Myeongjo',serif;font-weight:600;line-height:1.25;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,3.8vw,46px)}h3{margin:0;font-size:1.3rem;line-height:1.4;font-weight:600}p{margin:0;max-width:36em}
+img{display:block;width:100%;object-fit:cover}a{color:inherit}
+.band{padding:clamp(52px,7vw,92px) max(4vw,18px)}.in{max-width:1240px;margin:auto}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:8px 22px;border-radius:6px;font-weight:600;text-decoration:none;background:#14202b;color:#fff}.btn.w{background:#fff;color:#14202b}.btn.p{background:var(--pur)}
+.ph{aspect-ratio:4/3;border-radius:6px}
+:focus-visible{outline:4px solid var(--sun);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:6px 22px;padding:8px max(4vw,18px)}
+.logo{font:600 1.35rem Hahmlet,serif;text-decoration:none;white-space:nowrap}.logo img{width:150px;background:#fff;border-radius:4px}
+.c1{color:light-dark(#17466f,#8cc0ee)}.c2{color:light-dark(#a4312f,#f39a90)}.c3{color:light-dark(#3c6a2c,#a5d490)}
+nav{display:flex;margin-left:auto;overflow-x:auto;scrollbar-width:none}nav a{flex:none;display:flex;align-items:center;min-height:44px;padding:0 10px;font-size:.95rem;font-weight:500;text-decoration:none}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+#size{flex:none;min-height:44px;padding:0 14px;border:2px solid currentColor;border-radius:6px;background:none;color:var(--ink);font:600 16px 'IBM Plex Sans KR',sans-serif;cursor:pointer}
+@media(max-width:900px){header{flex-wrap:wrap}#size{margin-left:auto}nav{order:3;width:100%;margin:0 -10px}}
+.top{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(0,1fr)}
+.hero{background:var(--navy);color:#fff;display:flex;flex-direction:column}.hero img{height:auto;flex:none}
+.hero div{flex:1;display:flex;flex-direction:column;justify-content:center;padding:30px max(4vw,18px) 36px}h1{font-size:clamp(38px,5.2vw,68px);line-height:1.15}.hero p{font-size:1.15rem;margin-top:12px}
+.reel{background:var(--pur);color:#fff;text-decoration:none;padding:26px clamp(18px,2.4vw,34px);display:flex;flex-direction:column;gap:14px}.reel b{display:flex;align-items:center;gap:10px;font-weight:600}.reel img{height:auto;border-radius:6px}.reel .h{font-size:1.5rem}.reel u{text-underline-offset:5px}
+@media(max-width:820px){.top{grid-template-columns:minmax(0,1fr)}}
+.now{background:var(--sun);color:#14202b;padding:20px max(4vw,18px)}.now .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 32px}.now p{font-size:1.2rem;font-weight:600}.bt{display:flex;flex-wrap:wrap;gap:10px}
+</style>
+<header><a class="logo" href="#top" aria-label="수상한청춘학교 처음으로"><img src="img/w/logo.png" alt="실버문화복합공간 수상한 청춘학교" width="150"></a>
+<nav aria-label="메뉴"><a href="#insta">학교 소식</a><a href="#apply">10기 모집</a><a href="#class">강좌</a><a href="#about">학교 소개</a><a href="#space">공간</a><a href="#board">게시판</a><a href="#visit">오시는 길</a></nav>
+<button id="size" type="button" aria-pressed="false">글자 크게</button></header>
+<main id="top">
+<section class="top"><div class="hero"><img src="img/hero.jpg" alt="9기 종강파티 현수막을 들고 다 함께 찍은 단체사진"><div><h1>내일이 기대되는 하루</h1><p>제천시 덕산·수산·한수면 어르신들의 놀이터이자 쉼터, 그리고 배움터입니다.</p></div></div>
+<a class="reel" href="https://www.instagram.com/susangschool/reel/DhPZhk8PALN/" target="_blank" rel="noopener"><b><svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M10 8.5v7l6-3.5z" fill="currentColor"/></svg>인스타그램 새 영상</b><img src="img/swing.jpg" alt="나무 그늘에서 그네를 타는 어르신들"><span class="h">2026년 하반기 이야기</span><span>춤추고 노래하고, 걷고 두드리며 9기 수업을 함께했습니다. <u>영상 보기</u></span></a></section>
+<section class="now" aria-label="10기 신청"><div class="in"><p>10기 신청을 받고 있습니다. 수강료와 점심 식사가 무료입니다.</p><div class="bt"><a class="btn" href="#apply">신청 방법 보기</a><a class="btn w" href="tel:043-644-0889">전화 043-644-0889</a></div></div></section>
+
+<style>
+.hd{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:18px 32px;margin-bottom:32px}.hd p{margin-top:10px;color:var(--soft)}
+.ig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:28px}.ig a{text-decoration:none}
+.lead{background:var(--lil);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}.lead img{height:auto}.lead span{display:block;padding:0 26px}.lead .h{font-size:1.6rem;padding-top:24px}.lead span:last-child{padding-block:10px 28px}
+.six{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 16px;align-content:space-between}.six img,.tile{aspect-ratio:4/3;border-radius:6px}.six b{display:block;margin-top:10px;font-weight:600;line-height:1.4}.six small{font-size:.85rem;color:var(--soft)}
+.tile{background:var(--sun);color:#14202b;display:flex;flex-direction:column;justify-content:center;padding:12%;font:600 1.5rem/1.25 Hahmlet,serif}
+@media(max-width:900px){.ig{grid-template-columns:minmax(0,1fr)}}@media(max-width:560px){.six{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="insta"><div class="in"><div class="hd"><div><h2>요즘 학교는 이렇습니다</h2><p>인스타그램에 올라온 수업과 행사 소식입니다. 사진을 누르면 글이 열립니다.</p></div>
+<a class="btn p" href="https://www.instagram.com/susangschool/" target="_blank" rel="noopener"><svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="15" rx="3"/><path d="M8 5l1.5-2h5L16 5"/><circle cx="12" cy="12.5" r="3.6"/></svg>인스타그램 @susangschool</a></div>
+<div class="ig"><a class="lead" href="https://www.instagram.com/susangschool/p/DhPTbMgox8N/" target="_blank" rel="noopener"><img src="img/party.jpg" alt="9기 종강파티에서 연주하는 우쿠렐레반과 손뼉 치는 관객" loading="lazy"><span class="h">9기 종강파티가 열렸습니다</span><span>웰니스왈츠반의 왈츠와 우쿠렐레반의 연주에 이어, 어리산밴드의 노래에 모두가 손뼉 치며 함께 불렀습니다.</span></a><div class="six" id="six"></div></div></div></section>
+
+<style>
+#apply{background:var(--navy);color:#fff}.f4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 36px;margin:32px 0 48px}.f4 h3{font-size:1rem;color:#ffd67a}.f4 p{font-size:1.12rem;line-height:1.55}
+.wk{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:18px}.wk>div{background:var(--bg);color:var(--ink);border-radius:6px;padding:20px}.wk h4{font:600 1.45rem Hahmlet,serif;margin:0 0 8px}.wk p{padding:8px 0;border-top:1px solid var(--line);font-size:1.05rem;font-weight:600;line-height:1.35}.wk small{display:block;font-size:.83rem;font-weight:400;color:var(--soft)}
+.st{list-style:none;margin:44px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.st li{border-top:5px solid var(--sun);padding-top:14px}
+@media(max-width:980px){.f4{grid-template-columns:repeat(2,minmax(0,1fr))}.wk{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:640px){.f4,.wk,.st{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="apply"><div class="in"><h2>10기는 1월 11일에 시작합니다</h2>
+<div class="f4"><div><h3>수업 기간</h3><p>2027년 1월 11일부터 5월 31일까지</p></div><div><h3>신청 기간</h3><p>2026년 12월 14일부터 마감될 때까지</p></div>
+<div><h3>신청 대상</h3><p>덕산·수산·한수면에 사시는 만 65세 이상 어르신. 한글 강좌는 만 60세부터</p></div><div><h3>비용</h3><p>수강료와 점심, 간식 무료. 들꽃그림만 재료비 5만 원</p></div></div>
+<h3>요일별 시간표</h3><div class="wk" id="wk"></div>
+<ol class="st"><li><h3>전화로 물어보기</h3><p>043-644-0889로 듣고 싶은 강좌를 상담합니다.</p></li><li><h3>학교에 와서 접수하기</h3><p>접수는 방문으로만 받습니다. 새로 오시는 분을 먼저 받습니다.</p></li><li><h3>함께 다니기</h3><p>한 달에 세 번 이상 나오실 수 있으면 됩니다.</p></li></ol></div></section>
+
+<style>
+.cl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px 32px;margin-top:32px}.cl .ph{aspect-ratio:16/9}.cl h3{font-size:1.45rem;margin:16px 0 6px}
+dl{margin:0}dl div{display:grid;grid-template-columns:7.6em minmax(0,1fr);gap:0 12px;padding:8px 0;border-top:1px solid var(--line)}dt{font-weight:600}dd{margin:0;color:var(--soft)}
+.heart{background:light-dark(#e6f0e2,#1f3322);border-radius:6px;padding:clamp(24px,3vw,40px);margin-top:48px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:14px 40px;align-items:center}.heart .h{font-size:1.7rem;color:light-dark(#28501f,#b9e0ab)}
+@media(max-width:760px){.cl,.heart{grid-template-columns:minmax(0,1fr)}}
+.say{background:var(--pur);color:#fff}.say{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center}.say img{height:auto}.say ul{list-style:none;margin:0;padding:34px max(4vw,18px);display:grid;gap:26px}.say li{font:600 1.2rem/1.5 Hahmlet,serif}.say small{display:block;font:.85rem 'IBM Plex Sans KR',sans-serif;margin-top:6px;color:#eed9f0}
+@media(max-width:820px){.say{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="class"><div class="in"><h2>무엇을 배우나요</h2><div class="cl" id="cl"></div>
+<style>
+.old{margin-top:64px}.old>h3{font-size:1.6rem}.pg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 20px;margin-top:20px}.pg img{aspect-ratio:4/3;border-radius:6px}.pg b{display:block;margin-top:10px;font-weight:600;font-size:1.08rem}.pg p{font-size:.92rem;line-height:1.55;color:var(--soft)}.pg small{display:block;font-size:.82rem;color:var(--soft);margin-top:4px}
+@media(max-width:980px){.pg{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:480px){.pg{grid-template-columns:minmax(0,1fr)}}
+</style><div class="old"><h3>그동안 함께한 강좌</h3><p>지난 기수에 열렸던 강좌입니다. 기수마다 강좌가 달라집니다.</p><div class="pg" id="pg"></div></div>
+<div class="heart"><p class="h">마음이 힘들 때, 심리상담</p><div><p>가족이나 친구와의 갈등, 우울과 불안, 외로움과 상실감으로 힘든 분을 기다립니다.</p><p><b>만 65세 이상 어르신, 돌봄 종사자</b></p></div></div></div></section>
+<section class="say" aria-label="학생들의 한마디"><img src="img/nordic.jpg" alt="갈대밭 앞에 선 9기 노르딕워킹반" loading="lazy"><ul><li>“갈 곳이 있다는 게 생활에 활기가 생긴다.”<small>풍물반 학생</small></li><li>“여럿이 같이 먹으니 모든 게 맛있다.”<small>글쓰기반 학생</small></li><li>“수업 분위기가 좋아서 중학교 온 거 같다.”<small>영어반 학생</small></li><li>“악기를 하나 다룰 수 있어서 뿌듯하다.”<small>우쿠렐레반 학생</small></li></ul></section>
+
+<style>
+#about{background:var(--lil)}#about .in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px 64px;align-items:center}.ss{margin-top:22px}.ss p{display:flex;align-items:center;gap:20px;font-size:1.2rem;line-height:1.4}.ss .h{flex:none;font-size:4.2rem;line-height:1.25}
+.pr a{display:flex;align-items:center;min-height:46px;font-weight:500;text-underline-offset:5px}.tx{display:grid;gap:20px}
+@media(max-width:800px){#about .in{grid-template-columns:minmax(0,1fr)}}
+.sp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 20px;margin-top:32px}figure{margin:0}.sp img{height:auto;aspect-ratio:286/335;border-radius:6px}.sp .w{grid-column:span 2}.sp .w img{aspect-ratio:4/3}.sp .v img{aspect-ratio:16/9}figcaption{padding-top:10px;color:var(--soft)}figcaption b{display:block;font-size:1.2rem;font-weight:600;color:var(--ink)}
+@media(max-width:800px){.sp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band" id="about"><div class="in"><div><h2>왜 ‘수상한’ 학교인가요</h2><div class="ss"><p><span class="h c1">수</span>수산, 덕산, 한수 실버를 위한</p><p><span class="h c2">상</span>상쾌, 통쾌, 유쾌한 놀이터에서</p><p><span class="h c3">한</span>한판 놀아보세</p></div></div>
+<div class="tx"><p>2022년 11월 1기로 문을 열었고, 매년 1월과 7월에 새 기수가 시작됩니다. 한국수자원공사의 위탁을 받아 사회적협동조합파란이 운영합니다.</p>
+<div class="pr"><h3>언론에 소개된 학교</h3><a href="https://www.ytn.co.kr/_ln/0115_202403020830434744" target="_blank" rel="noopener">YTN, 나이 잊고 활력 찾았죠</a><a href="https://vop.co.kr/A00001641010.html" target="_blank" rel="noopener">민중의소리, 덕산 어르신들의 천국</a></div></div></div></section>
+<style>
+.story{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 48px;margin-top:36px}.story h3{font:600 1.4rem/1.4 Hahmlet,serif;margin-bottom:12px}.story p+p{margin-top:12px}.wide{border-radius:6px;margin-top:0}
+.law{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px;margin-top:36px;align-items:start}.law p+p,.law dl{margin-top:16px}.law img{border-radius:6px}.law figcaption{font-size:.9rem}
+#coop{background:light-dark(#eaf2f9,#152636)}#org{background:#fff;border-radius:6px;padding:14px;margin-top:20px}
+.yr{margin-top:28px;border-top:2px solid var(--ink)}.yr div{display:grid;grid-template-columns:5em minmax(0,1fr);gap:8px 24px;padding:16px 0;border-bottom:1px solid var(--line)}.yr b{font:600 1.6rem/1.3 Hahmlet,serif;color:light-dark(#17466f,#8cc0ee)}.yr ul{list-style:none;margin:0;padding:0;columns:2;column-gap:40px}.yr li{break-inside:avoid;padding:2px 0}.yr li span{display:inline-block;min-width:3em;font-weight:600}
+@media(max-width:860px){.story,.law{grid-template-columns:minmax(0,1fr)}.yr ul{columns:1}}@media(max-width:480px){.yr div{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="story"><div class="in"><img class="wide" src="img/w/84.jpg" alt="2025년 가을소풍에서 현수막을 들고 찍은 단체사진" loading="lazy">
+<div class="story"><div><h3>행복한 노후를 함께 찾습니다</h3><p>모두가 행복한 노후를 꿈꿉니다. 하지만 무엇이 행복한 노후인지, 그것을 어떻게 만들어갈 수 있을지에 대한 답은 아직 우리 사회에 충분히 논의되지 못하고 있습니다. 노후를 어떻게 살아갈 것인지에 대한 고민은 여전히 개인의 몫으로 남아 있습니다.</p><p>수상한청춘학교는 그 질문에 대한 답을 배움과 관계, 그리고 일상 속에서 함께 찾아가고자 합니다.</p></div>
+<div><h3>배우고 때때로 익히는 것이 즐겁지 아니한가</h3><p>『논어』의 유명한 구절입니다. 배움은 누군가와 경쟁하기 위한 수단이 아닌, 스스로를 발견하고 삶을 더욱 풍요롭게 만들어가는 과정입니다.</p><p>새로운 것을 배우고 익히며 조금씩 변화해가는 기쁨은 나이와 상관없이 누구나 즐길 수 있습니다. 학생 어르신들이 배움을 온전히 즐기고 나누기를 바랍니다.</p></div>
+<div><h3>내일이 기대되는 하루가 될 수 있도록</h3><p>서로의 안부를 묻고, 이야기를 나누며, 함께 웃는 시간은 우리의 일상을 지탱하는 소중한 시간입니다. 수상한청춘학교는 그 당연한 관계가 다시 자연스럽게 이어지는 공간이 되고자 합니다.</p><p>평범한 일상 속에서 새로운 즐거움을 발견하고, 어제보다 조금 더 나은 내일을 함께 만들어갑니다.</p></div></div></div></section>
+<section class="band" id="coop"><div class="in"><h2>함께 만드는 사회적협동조합파란</h2><div class="law"><div><p>사회적협동조합파란은 일하는 사람이 주인 되어 양질의 서비스를 제공하는 사회적돌봄을 실현하고, 대안적인 형태의 새로운 돌봄 공동체를 만들기 위해 설립한 비영리법인입니다.</p><p>지역에 필요한 다양한 복지 서비스를 개발하고, 지역의 여러 공동체와 연대하여 주민들의 삶의 질 향상에 기여하고자 합니다.</p>
+<dl><div><dt>설립</dt><dd>2020년 11월 2일</dd></div><div><dt>대표이사</dt><dd>서건성</dd></div><div><dt>방문요양</dt><dd>사회적협동조합파란사회서비스센터</dd></div><div><dt>실버문화복합공간</dt><dd>수상한청춘학교 (한국수자원공사 위탁)</dd></div><div><dt>긴급돌봄</dt><dd>제천시 위탁, 2026년부터</dd></div><div><dt>봉사단 활동</dt><dd>VMS 인증기관으로 지역사회봉사단 활동을 지원합니다</dd></div></dl></div>
+<div><figure><img src="img/w/81.jpg" alt="밭 옆에 있는 수상한청춘학교 건물" loading="lazy"><figcaption>수상한청춘학교 건물</figcaption></figure></div></div>
+<h3 style="margin-top:44px">조직도</h3><div id="org"><img src="img/w/org.png" alt="조직도. 사회적협동조합파란, 이사회, 파란사회서비스센터 아래에 방문요양사업, 긴급돌봄지원사업, 실버문화복합공간 수상한청춘학교가 있고, 학교는 복지사업팀과 운영관리팀, 방문요양과 긴급돌봄은 사무국의 사회복지사와 요양보호사로 이루어집니다." loading="lazy" style="max-width:860px;margin:auto"></div>
+<h3 style="margin-top:44px">걸어온 길</h3><div class="yr" id="yr"></div></div></section>
+<section class="band" id="space"><div class="in"><h2>쉬어가기 좋은 공간</h2><div class="sp">
+<figure class="w"><img src="img/rest.jpg" alt="소파와 평상이 있는 담소공간" loading="lazy"><figcaption><b>담소공간</b>모여 앉아 이야기 나누는 자리</figcaption></figure>
+<figure class="w"><img src="img/footbath.jpg" alt="나무로 꾸민 족욕카페" loading="lazy"><figcaption><b>족욕카페</b>차를 마시며 발을 담그는 곳</figcaption></figure>
+<figure><img src="img/w/86.jpg" alt="간판이 걸린 학교 입구" loading="lazy"><figcaption><b>입구</b>대강당 1층에 있습니다</figcaption></figure>
+<figure><img src="img/w/92.jpg" alt="의자 두 개가 놓인 상담실" loading="lazy"><figcaption><b>상담실</b>회원 접수와 상담을 하는 곳</figcaption></figure>
+<figure><img src="img/w/91.jpg" alt="안마의자 두 대" loading="lazy"><figcaption><b>안마 쉼터</b>피로를 푸는 자율 회복 공간</figcaption></figure>
+<figure><img src="img/fit.jpg" alt="실내 자전거와 근력 운동 기구" loading="lazy"><figcaption><b>운동 기구</b>틈틈이 몸을 움직이는 곳</figcaption></figure>
+<figure class="w v"><img src="img/w/87.jpg" alt="책상이 놓인 다목적실" loading="lazy"><figcaption><b>다목적실</b>수업과 모임에 자유롭게 쓰는 공간</figcaption></figure>
+<figure class="w v"><img src="img/w/88.jpg" alt="물리치료 기구가 놓인 건강증진실" loading="lazy"><figcaption><b>건강증진실</b>물리치료 기구를 이용하는 공간</figcaption></figure>
+<figure class="w v"><img src="img/w/93.jpg" alt="식탁이 놓인 식당" loading="lazy"><figcaption><b>식당</b>점심을 함께 먹는 곳</figcaption></figure>
+<figure class="w v"><img src="img/w/94.jpg" alt="조리실" loading="lazy"><figcaption><b>조리실</b>매일 식사를 준비하는 곳</figcaption></figure>
+</div></div></section>
+
+<style>
+#board{background:var(--lil)}.ft{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}.ft button{min-height:46px;padding:0 18px;border-radius:6px;border:1.5px solid var(--pur);background:var(--bg);color:var(--ink);font:500 .95rem 'IBM Plex Sans KR',sans-serif;cursor:pointer}.ft button[aria-pressed=true]{background:var(--pur);color:#fff}
+#bd{background:var(--bg);border-radius:6px;padding:4px clamp(14px,2.4vw,30px)}#bd details{border-top:1px solid var(--line)}#bd details:first-child{border:0}#bd summary{display:grid;grid-template-columns:7em 7.6em minmax(0,1fr);gap:4px 14px;align-items:baseline;padding:15px 0;cursor:pointer;list-style:none}#bd summary::-webkit-details-marker{display:none}#bd summary b{font-weight:600}#bd summary span{font-size:.88rem;color:var(--soft)}#bd summary:hover b{text-decoration:underline;text-underline-offset:5px}
+.bx{padding:4px 0 28px;display:grid;gap:14px}.bx p{white-space:pre-line}.ims{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px;align-items:start}.ims img{border-radius:4px;max-width:760px}.vl{display:flex;flex-wrap:wrap;gap:10px}
+@media(max-width:700px){#bd summary{grid-template-columns:auto minmax(0,1fr)}#bd summary b{grid-column:1/-1;grid-row:2}}
+</style>
+<section class="band" id="board"><div class="in"><h2>게시판</h2><p style="margin-top:10px">지난 공지와 행사, 언론에 나온 이야기입니다. 제목을 누르면 내용이 열립니다.</p><div class="ft" id="ft"></div><div id="bd"></div></div></section>
+<style>
+#visit{background:var(--sun);color:#14202b}#visit .in{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:28px 48px}#visit p{font-size:1.2rem;font-weight:500;margin-top:14px}.tel{display:block;font:600 clamp(36px,5vw,58px)/1.2 Hahmlet,serif;text-decoration:none;white-space:nowrap;margin-bottom:12px}
+footer{background:#14202b;color:#fff;padding:32px max(4vw,18px);font-size:.92rem}footer .in{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px}footer a{margin-left:18px}footer span:last-child a:first-child{margin-left:0}
+</style>
+<section class="band" id="visit"><div class="in"><div><h2>편하게 들르세요</h2><p>충북 제천시 덕산면 도전로 320<br>순복음신학대학교 대강당 1층</p></div><div><a class="tel" href="tel:043-644-0889">043-644-0889</a><a class="btn" href="https://map.naver.com/p/search/%EC%A0%9C%EC%B2%9C%EC%8B%9C%20%EB%8D%95%EC%82%B0%EB%A9%B4%20%EB%8F%84%EC%A0%84%EB%A1%9C%20320" target="_blank" rel="noopener">네이버 지도에서 길 찾기</a></div></div></section>
+</main>
+<footer><div class="in"><span>실버문화복합공간 수상한청춘학교 · 사회적협동조합파란</span><span>팩스 043-644-4888</span><span><a href="mailto:susang0889@naver.com">susang0889@naver.com</a><a href="https://www.instagram.com/susangschool/" target="_blank" rel="noopener">인스타그램</a></span></div></footer>
+<script>{
+const $=i=>document.getElementById(i),ig='https://www.instagram.com/susangschool/p/';
+$('six').innerHTML=[['DhPKXg6o_yS','','','10기 운영 안내','12월'],['DhPKD6uo3c2','dance','팔을 펼치고 한국무용을 배우는 어르신들','한국무용 특강','12월'],['DfghzwOmWZj','walk','스틱을 함께 잡고 걷는 어르신 두 분','노르딕워킹 수업','11월'],['Dc-RcSpk8oQ','concert','성악 공연을 보는 관객들','찾아가는 콘서트','9월'],['DcSnZbIk6WL','parents','야외무대에서 합창하는 어르신들','어버이날 합창 공연','8월'],['DcSmu46k9UR','team','벚나무 아래 분홍 옷을 맞춰 입은 공연팀','벚꽃 아래 공연팀','8월']]
+.map(([u,s,a,t,d])=>`<a href="${ig+u}/" target="_blank" rel="noopener">${s?`<img src="img/${s}.jpg" alt="${a}" loading="lazy">`:'<span class="tile">10기<br>운영 안내</span>'}<b>${t}</b><small>2026년 ${d} 게시</small></a>`).join('');
+const am='오전 10:00~11:30',pm='오후 1:30~3:00';
+$('wk').innerHTML=[['월요일',[['글쓰기',am],['소매틱스',am],['풍물',pm],['들꽃그림','오후 1:30~3:30']]],['화요일',[['민요',am],['생활체육',pm]]],['수요일',[['라인에어로빅',am],['종이접기',am+', 2월 24일부터'],['인지증예방교육',pm]]],['목요일',[['스마트폰 기초',am+', 10회'],['스마트폰 인문학','기초 10회가 끝난 뒤 개설 예정'],['생활체육',pm]]],['금요일',[['합창',am],['글짓기',am],['한국무용',pm],['영어 초급','오후 1:30~2:30'],['영어 중급','오후 2:30~3:30']]]]
+.map(([d,c])=>`<div><h4>${d}</h4>${c.map(([n,t])=>`<p>${n}<small>${t}</small></p>`).join('')}</div>`).join('');
+$('cl').innerHTML=[['choir','지휘에 맞춰 노래하는 합창단','문화예술',[['합창','함께 노래하고 축제 무대에도 섭니다'],['민요','우리 가락을 차근차근 배웁니다'],['풍물','장단을 익히며 신명을 냅니다'],['한국무용','우리 춤사위를 배웁니다'],['들꽃그림','들꽃을 살펴보고 천에 그립니다'],['종이접기','손끝으로 색종이를 접습니다']]],
+['health','의자에 앉아 두 팔을 뻗는 생활체육 수업','체육과 건강',[['생활체육','스트레칭과 근력운동, 체조를 합니다'],['소매틱스','내 몸을 느끼며 부드럽게 움직입니다'],['라인에어로빅','줄을 맞춰 신나게 움직입니다'],['인지증예방교육','놀이와 활동으로 머리를 깨웁니다']]],
+['study','칠판 앞 선생님과 책상에 둘러앉은 한글반','글과 말',[['글쓰기','글자를 익히고 또박또박 씁니다'],['글짓기','내 이야기를 글로 짓습니다'],['영어 초급·중급','생활에서 만나는 영어를 읽습니다']]],
+['phone','화면을 보며 스마트폰을 배우는 어르신들','스마트폰',[['스마트폰 기초','스마트폰을 편하게 쓰는 법을 10회 동안 배웁니다'],['스마트폰 인문학','기초 수업이 끝난 뒤 열릴 예정입니다']]]]
+.map(([s,a,t,l])=>`<div><img class="ph" src="img/${s}.jpg" alt="${a}" loading="lazy"><h3>${t}</h3><dl>${l.map(([n,d])=>`<div><dt>${n}</dt><dd>${d}</dd></div>`).join('')}</dl></div>`).join('');
+
+const PG=[[100,'생활 도자기','실생활에서 쓸 수 있는 자연 친화적인 도자기를 만들었습니다.','권선희'],[101,'그림과 이야기','그림의 기초를 익혀 자기 이야기를 그림으로 그렸습니다.','이은홍'],[102,'실버 하모니','합창과 민요로 하나 되는 시간이었습니다.','송민혜'],[103,'청춘 댄스','다양한 음악과 동작으로 축제 같은 하루를 보냈습니다.','조휘주'],[104,'시니어 악기','텅드럼을 함께 치며 협동의 즐거움을 배웠습니다.','송민혜'],[105,'신나는 장구','장구 장단으로 삶의 활력을 찾았습니다.','류상준'],[108,'몸살림 운동','허리를 세우고 가슴을 펴면 마음이 열립니다.','박명란'],[97,'선배 시민 교육','노인의 존재와 역할을 다시 세우는 인문학 강좌입니다.','임종훈'],[112,'토닥토닥 내 인생','인생을 돌아보며 마음을 나누는 집단상담입니다.','강미영'],[114,'영상 자서전','스마트폰으로 나의 이야기를 영상에 담았습니다.','제천문화재단'],[117,'한글 교실','생활 속 글을 읽고 쓰며 불편을 덜었습니다.','박영미'],[118,'ABC랑 놀자','알파벳 소리를 익혀 영어 단어를 읽었습니다.','']];
+$('pg').innerHTML=PG.map(([n,t,d,k])=>`<div><img src="img/w/${n}.jpg" alt="${t} 수업" loading="lazy"><b>${t}</b><p>${d}</p>${k?`<small>강사 ${k}</small>`:''}</div>`).join('');
+const YR={2020:[['11월','보건복지부 사회적협동조합 설립 인가'],['12월','노인복지시설 파란사회서비스센터 인가']],2021:[['1월','장기요양기관 지정, 파란사회서비스센터 개소'],['2월','의료봉사단 창단'],['3월','도시락봉사단, 미용봉사단 창단'],['3월','VMS 인증기관 위촉'],['4월','집수리봉사단 창단'],['4월','농촌형 지역사회통합돌봄 전국협의체 구성 준비위 참여'],['5월','간디공동체 청소년봉사동아리 “어깨동무”와 업무협약'],['9월','요양보호사와 취약계층을 위한 요가수업 개설'],['10월','제천여성새로일하기센터와 여성친화 일촌기업 협약']],2022:[['2월','청년여성네트워크활동가일자리지원사업 참여기업 선정'],['6월','충주 YWCA 산학협력협약'],['8월','한국수자원공사 충주권지사와 수상한청춘학교 위탁계약'],['11월','수상한청춘학교 1기 개강'],['12월','수상한청춘학교 개관식']],2023:[['3월','2기 개강'],['7월','3기 개강']],2024:[['1월','4기 개강'],['7월','5기 개강']],2025:[['1월','6기 개강'],['7월','7기 개강']],2026:[['1월','8기 개강'],['7월','9기 개강']]};
+$('yr').innerHTML=Object.keys(YR).reverse().map(y=>`<div><b>${y}</b><ul>${YR[y].map(([m,t])=>`<li><span>${m}</span> ${t}</li>`).join('')}</ul></div>`).join('');
+const R=(a,b)=>Array.from({length:b-a+1},(_,i)=>a+i),yt=(i,t='영상 보기')=>['https://www.youtube.com/watch?v='+i,t],J='신청은 방문접수만 가능하며, 상담은 전화로 가능합니다.\n모집이 끝난 지난 기수 안내입니다.';
+const B=[
+['2026-10-24','행사','2026년 가을소풍, 영월로 갑니다','청령포와 장릉을 걷고 낮도깨비 공연까지 함께 보는 하루입니다.',[15]],
+['2026-09-10','행사','체험학습, 오감으로 누리는 월악산의 선물','만수계곡에서 듣고, 맡고, 보고, 맛보고, 만지는 체험을 했습니다.',[51]],
+['2026-09-07','공지','수상한청춘학교 소개영상','',[],[yt('1UBVdiVbi8w','소개영상 보기')]],
+['2026-08-25','행사','찾아오는 문화공연, 성악앙상블 콰트로','충북문화재단이 주관하고 사회적협동조합파란 수상한청춘학교가 주최하는 공연입니다. 성악공연팀이 덕산으로 찾아옵니다. 멋진 공연 함께 봐요!',[10]],
+['2026-05-14','행사','2026년 봄축제 안내','2026년 수상한청춘학교 봄축제를 진행합니다! 누구나 올 수 있으니, 편하게 와서 구경하고 가세요.',[8]],
+['2026-05','언론','푸른제천 2026년 5월호, 수상한 청춘학교를 가다','제천시 소식지 「푸른제천」에 학교 이야기가 실렸습니다.',R(32,36)],
+['2026-03','공지','2026년 사업계획 및 예산안','2026년도 사회적협동조합파란 사업계획서 및 예산안입니다.',[]],
+['2026-03','공지','2025년 결산보고서','2025년도 사회적협동조합파란 세입세출 결산보고서입니다.',[]],
+['2025-12-12','공지','한글반 산문집 출판기념회','2022년 11월 수상한청춘학교가 개관하면서 지역의 어르신들이 “ㄱ, ㄴ”부터 배우기 시작하여 단어를 쓰고 문장을 쓰면서 자신의 감정을 표현하고 시를 쓰기 시작했습니다. 우리끼리 보고 울고 웃고 감동받기엔 글이 너무 아까워 출판을 하게 되었습니다.\n\n“가난해서, 여자여서, 먹고 살기 바빠서” 글을 배우지 못하신 어르신들의 삶의 희로애락이 다 담겨 있습니다. 하루하루가 힘겨운 이들에게 한글반 학생들의 삶의 이야기가 위로가 되고 힘이 되길 바랍니다.\n\n한글반 학생분들의 산문집 출판을 축하드립니다. 대단한 일을 해내신 겁니다!',[42,43,44]],
+['2025-12-07','행사','충북도민 합창페스티벌','2025년 충북도민 합창페스티벌이 성황리에 마무리되었습니다. 감사합니다!',R(1,4),[yt('cHhsPF1R0M8','공연영상 1'),yt('RO7TlbB09is','공연영상 2'),yt('pGnKcZjKg64','공연영상 3'),yt('LS_QZQJy7HA','공연영상 4')]],
+['2025-12-06','행사','합창페스티벌 참여 안내','수상한청춘학교의 합창반이 2025년 충북도민 합창페스티벌에 참여하게 되었습니다! 많은 응원과 관심 부탁드립니다.',[58]],
+['2025-12','모집','2026년 8기 운영 안내',J,[31,30]],
+['2025-11-13','공지','가을소풍을 다녀왔습니다','',[53,54,55]],
+['2025-07-23','언론','봉화재사람들, 일본 돌봄시설 연수보고','사회적협동조합파란이 일본 돌봄시설을 다녀와 봉화재신문에 연재한 연수보고입니다.',R(59,76)],
+['2025-06','모집','2025년 7기 운영 안내',J,[56,57]],
+['2025-05-17','행사','2025년 수상한청춘학교 봄축제','학생들이 만들고 준비한 봄축제입니다. 덕산전통시장 야외무대에서 음식, 전시, 판매, 공연이 열렸습니다.',[41,38,40,37,39]],
+['2025-03-17','언론','덕뿌네공방, 수업기록영상','',[],[yt('dPyOhJVSjpg')]],
+['2024-12','모집','2025년 6기 운영 안내',J,[78]],
+['2024-07-22','언론','CCS 종합뉴스, 제천 수상한청춘학교 노인들 첫 그림책 출간','65세가 넘었지만 처음 하는 일들이 많다며 청춘의 열정을 불태우는 학생들이 첫 그림책을 냈습니다.',[],[yt('iJU22FfRqQo','뉴스 보기')]],
+['2024-07-15','행사','오픈 인문학 강좌','수상한청춘학교 학생이 아니어도 누구나 들을 수 있는 오픈 강좌입니다! 아름다운 마무리, 가치 있는 삶에 대한 고민을 함께 해봅시다!',[77]],
+['2024-06','모집','2024년 5기 운영 안내',J,[16,17,18]],
+['2024-05-10','언론','마을 의사의 블로그, 수상한 청춘학교 인터뷰','학교가 생긴 이야기와 강좌를 소개한 인터뷰입니다.',[],[['https://blog.naver.com/ekeeper21/223442064271','블로그에서 읽기']]],
+['2024-03-02','언론','YTN, “나이 잊고 활력 찾았죠”','',[],[yt('diMBfxDmBUo','뉴스 보기'),['https://www.ytn.co.kr/_ln/0115_202403020830434744','기사 읽기']]],
+['2024-02-27','언론','CCS 충북방송, “노년을 의미있게”','',[],[yt('kf0Fhv7piYA','뉴스 보기')]],
+['2023-12-15','행사','수상한 청춘학교 3기 발표회','작품 전시와 댄스, 합창, 텅드럼 공연을 함께한 세 번째 발표회입니다.',[9]],
+['2023-12','모집','2024년 4기 운영 안내',J,[6,7]],
+['2023-10-20','행사','제2회 수물수물 힐링 콘서트','충주탄금공원 야외공연장에서 열린 콘서트입니다.',[79]],
+['2023-10-16','행사','선배시민들이 후배시민과 함께하는 인문학교육','10월부터 “청춘학교 인문학”이 시작됩니다!\n수상한청춘학교 학생들은 7월부터 약 두 달 반 동안 선배시민교육을 통해 노인의 사회적 위치와 역할을 알아보고, 나는 누구인지 생각해보는 교육을 받았습니다. 이제부터는 다양한 인문학교육을 통해 지역의 후배시민들과 교류하며, 돌봄의 대상에서 돌봄의 주체인 선배시민으로 거듭나는 밑거름을 준비해 보려고 합니다.',[5]],
+['2023-10-10','행사','청주공예비엔날레 현장학습','그림과 이야기반과 생활도자기반이 함께 청주공예비엔날레로 현장학습을 갔습니다. 교실에서의 배움이 더 넓어지고 힐링의 시간이 되기를 기대합니다.\n남제천농협에서 45인승 차량을 저렴하게 빌릴 수 있도록 도와주셨습니다. 감사합니다!',[11]],
+['2023-09-25','행사','심폐소생술 교육','오후 1시 30분부터 4시 30분까지 학교에서 심폐소생술을 배웠습니다.',[52]],
+['2022-12-06','언론','제천뉴스원, 수상한청춘학교 개관식','',[],[yt('uu6Bz6jW5Uo','뉴스 보기')]],
+['','언론','민중의소리, 덕산 어르신들의 천국 ‘파란’과 ‘수상한 청춘학교’','학교를 만든 사람들과 수업 풍경을 담은 기사입니다.',[],[['https://vop.co.kr/A00001641010.html','기사 읽기']]],
+['','언론','봉화재사람들, 개관부터 1기 발표회까지','봉화재사람들에 실린 개관 소식과 1기 발표회, 교장 인터뷰입니다.',[46,47,48,49]],
+['','행사','4160 합창단 음원','4160시민합창 ‘세월의 울림’ 연습을 위한 음원 안내입니다.',[50]]];
+let F='전체';const fd=d=>{const [y,m,x]=d.split('-');return d?`${y}. ${+m}.${x?` ${+x}.`:''}`:''};
+const bd=()=>{$('ft').innerHTML=['전체','공지','행사','언론','모집'].map(c=>`<button type="button" aria-pressed="${c===F}" data-c="${c}">${c} ${c==='전체'?B.length:B.filter(b=>b[1]===c).length}</button>`).join('');
+$('bd').innerHTML=B.filter(b=>F==='전체'||b[1]===F).map(([d,c,t,x,im=[],ln=[]])=>`<details><summary><span>${c==='모집'?'학기별 모집':c==='언론'?'언론 속 학교':c}</span><span>${fd(d)}</span><b>${t}</b></summary><div class="bx">${x?`<p>${x}</p>`:''}${ln.length?`<div class="vl">${ln.map(([u,l])=>`<a class="btn p" href="${u}" target="_blank" rel="noopener">${l}</a>`).join('')}</div>`:''}${im.length?`<div class="ims">${im.map((n,i)=>`<img src="img/w/${n}.jpg" alt="${t} ${i+1}" loading="lazy">`).join('')}</div>`:''}</div></details>`).join('')};
+$('ft').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;F=b.dataset.c;bd();$('ft').querySelector('[aria-pressed=true]').focus()});bd();
+const b=$('size'),set=v=>{document.documentElement.classList.toggle('big',v);b.setAttribute('aria-pressed',v);b.textContent=v?'글자 보통':'글자 크게'};let v=false;try{v=localStorage.getItem('big')==='1'}catch{}set(v);b.addEventListener('click',()=>{v=!v;set(v);try{localStorage.setItem('big',v?'1':'0')}catch{}});
+}</script>
+</body></html>
