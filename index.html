@@ -135,7 +135,7 @@ dl{margin:0}dl div{display:grid;grid-template-columns:7.6em minmax(0,1fr);gap:0 
 <style>
 #board{background:var(--lil)}.ft{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0}.ft button{min-height:46px;padding:0 18px;border-radius:6px;border:1.5px solid var(--pur);background:var(--bg);color:var(--ink);font:500 .95rem 'IBM Plex Sans KR',sans-serif;cursor:pointer}.ft button[aria-pressed=true]{background:var(--pur);color:#fff}
 #bd{background:var(--bg);border-radius:6px;padding:4px clamp(14px,2.4vw,30px)}#bd details{border-top:1px solid var(--line)}#bd details:first-child{border:0}#bd summary{display:grid;grid-template-columns:7em 7.6em minmax(0,1fr);gap:4px 14px;align-items:baseline;padding:15px 0;cursor:pointer;list-style:none}#bd summary::-webkit-details-marker{display:none}#bd summary b{font-weight:600}#bd summary span{font-size:.88rem;color:var(--soft)}#bd summary:hover b{text-decoration:underline;text-underline-offset:5px}
-.bx{padding:4px 0 28px;display:grid;gap:14px}.bx p{white-space:pre-line}.ims img[src*=jp5]{grid-column:1/-1}.ims{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px;align-items:start}.ims img{border-radius:4px;max-width:760px}.vl{display:flex;flex-wrap:wrap;gap:10px}
+.bx{padding:4px 0 28px;display:grid;gap:14px}.bx p{white-space:pre-line}.ims{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:14px;align-items:start}.ims img{border-radius:4px;max-width:760px}.vl{display:flex;flex-wrap:wrap;gap:10px}
 @media(max-width:700px){#bd summary{grid-template-columns:auto minmax(0,1fr)}#bd summary b{grid-column:1/-1;grid-row:2}}
 </style>
 <section class="band" id="board"><div class="in"><h2>게시판</h2><p style="margin-top:10px">지난 공지와 행사, 언론에 나온 이야기입니다. 제목을 누르면 내용이 열립니다.</p><div class="ft" id="ft"></div><div id="bd"></div></div></section>
@@ -145,6 +145,15 @@ footer{background:#14202b;color:#fff;padding:32px max(4vw,18px);font-size:.92rem
 </style>
 <section class="band" id="visit"><div class="in"><div><h2>편하게 들르세요</h2><p>충북 제천시 덕산면 도전로 320<br>순복음신학대학교 대강당 1층</p></div><div><a class="tel" href="tel:043-644-0889">043-644-0889</a><a class="btn" href="https://map.naver.com/p/search/%EC%A0%9C%EC%B2%9C%EC%8B%9C%20%EB%8D%95%EC%82%B0%EB%A9%B4%20%EB%8F%84%EC%A0%84%EB%A1%9C%20320" target="_blank" rel="noopener">네이버 지도에서 길 찾기</a></div></div></section>
 </main>
+<style>
+.zm{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in;position:relative;font:inherit;color:inherit;max-width:760px}.zm::after{content:"크게 보기";position:absolute;right:10px;bottom:10px;background:#14202b;color:#fff;font-size:.9rem;font-weight:600;line-height:1.2;padding:8px 12px;border-radius:6px}.ims .zm:has(img[src*=jp5]){grid-column:1/-1}
+#lb{width:100vw;height:100vh;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0f161d;color:#fff}#lb[open]{display:grid;grid-template-rows:auto minmax(0,1fr)}#lb::backdrop{background:#0f161d}
+#lb .bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px;padding:10px 14px}#lb .bar span{flex:1 1 8em;font-size:.95rem}#lb button{min-height:48px;padding:6px 16px;border-radius:6px;border:2px solid #fff;background:none;color:#fff;font:600 1rem 'IBM Plex Sans KR',sans-serif;cursor:pointer}#lb button:disabled{opacity:.35;cursor:default}#lb .x{background:#fff;color:#14202b}
+#lb .pan{overflow:auto;overscroll-behavior:contain;text-align:center}#lb .pan img{display:inline-block;width:auto;height:auto;vertical-align:top;cursor:zoom-in}#lb .pan img.fit{max-width:100%;max-height:100%}#lb .pan img.wide{width:min(100%,1200px)}#lb .pan img.big{cursor:zoom-out;max-width:none;width:max(1600px,150%)}
+@media(max-width:600px){#lb .bar{gap:6px;padding:8px 10px}#lb .bar span{flex:1 1 2em}#lb button{padding:6px 9px;font-size:.92rem}#lb .pan img.big{width:1100px}}
+</style>
+<dialog id="lb" aria-label="사진 크게 보기"><div class="bar"><span id="lbn" aria-live="polite"></span><button type="button" id="lbp">이전</button><button type="button" id="lbx">다음</button><button type="button" id="lbz">더 크게</button><button type="button" id="lbc" class="x">닫기</button></div><div class="pan" id="lbs" tabindex="0"><img id="lbi" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt=""></div></dialog>
+
 <footer><div class="in"><span>실버문화복합공간 수상한청춘학교 · 사회적협동조합파란</span><span>팩스 043-644-4888</span><span><a href="mailto:susang0889@naver.com">susang0889@naver.com</a><a href="https://www.instagram.com/susangschool/" target="_blank" rel="noopener">인스타그램</a><a href="https://pf.kakao.com/_kxeFBX" target="_blank" rel="noopener">카카오톡 채널</a></span></div></footer>
 <script>{
 const $=i=>document.getElementById(i),ig='https://www.instagram.com/susangschool/p/';
@@ -174,12 +183,12 @@ const B=[
 ['2026-05','언론','푸른제천 2026년 5월호, 수상한 청춘학교를 가다','제천시 소식지 「푸른제천」에 학교 이야기가 실렸습니다.',R(32,36)],
 ['2026-03','공지','2026년 사업계획 및 예산안','2026년도 사회적협동조합파란 사업계획서 및 예산안입니다.',[]],
 ['2026-03','공지','2025년 결산보고서','2025년도 사회적협동조합파란 세입세출 결산보고서입니다.',[]],
+['2026-01-28','언론','봉화재사람들, 일본 돌봄시설 연수보고','사회적협동조합파란이 일본 돌봄시설을 다녀와 봉화재사람들에 연재한 연수보고입니다. 2025년 3월 제26호부터 2026년 1월 제31호까지 여섯 번에 걸쳐 실렸습니다.\n지면을 누르면 크게 볼 수 있습니다.',['jr1','jr2','jr3','jr4','jr5','jr6']],
 ['2025-12-12','공지','한글반 산문집 출판기념회','2022년 11월 수상한청춘학교가 개관하면서 지역의 어르신들이 “ㄱ, ㄴ”부터 배우기 시작하여 단어를 쓰고 문장을 쓰면서 자신의 감정을 표현하고 시를 쓰기 시작했습니다. 우리끼리 보고 울고 웃고 감동받기엔 글이 너무 아까워 출판을 하게 되었습니다.\n\n“가난해서, 여자여서, 먹고 살기 바빠서” 글을 배우지 못하신 어르신들의 삶의 희로애락이 다 담겨 있습니다. 하루하루가 힘겨운 이들에게 한글반 학생들의 삶의 이야기가 위로가 되고 힘이 되길 바랍니다.\n\n한글반 학생분들의 산문집 출판을 축하드립니다. 대단한 일을 해내신 겁니다!',[42,43,44]],
 ['2025-12-07','행사','충북도민 합창페스티벌','2025년 충북도민 합창페스티벌이 성황리에 마무리되었습니다. 감사합니다!',R(1,4),[yt('cHhsPF1R0M8','공연영상 1'),yt('RO7TlbB09is','공연영상 2'),yt('pGnKcZjKg64','공연영상 3'),yt('LS_QZQJy7HA','공연영상 4')]],
 ['2025-12-06','행사','합창페스티벌 참여 안내','수상한청춘학교의 합창반이 2025년 충북도민 합창페스티벌에 참여하게 되었습니다! 많은 응원과 관심 부탁드립니다.',[58]],
 ['2025-12','모집','2026년 8기 운영 안내',J,[31,30]],
 ['2025-11-13','공지','가을소풍을 다녀왔습니다','',[53,54,55]],
-['2025-07-23','언론','봉화재사람들, 일본 돌봄시설 연수보고','사회적협동조합파란이 일본 돌봄시설을 다녀와 봉화재신문에 연재한 연수보고입니다.',R(59,76)],
 ['2025-06','모집','2025년 7기 운영 안내',J,[56,57]],
 ['2025-05-17','행사','2025년 수상한청춘학교 봄축제','학생들이 만들고 준비한 봄축제입니다. 덕산전통시장 야외무대에서 음식, 전시, 판매, 공연이 열렸습니다.',[41,38,40,37,39]],
 ['2025-03-17','언론','덕뿌네공방, 수업기록영상','',[],[yt('dPyOhJVSjpg')]],
@@ -202,8 +211,21 @@ const B=[
 ['','행사','4160 합창단 음원','4160시민합창 ‘세월의 울림’ 연습을 위한 음원 안내입니다.',[50]]];
 let F='전체';const fd=d=>{const [y,m,x]=d.split('-');return d?`${y}. ${+m}.${x?` ${+x}.`:''}`:''};
 const bd=()=>{$('ft').innerHTML=['전체','공지','행사','언론','모집'].map(c=>`<button type="button" aria-pressed="${c===F}" data-c="${c}">${c} ${c==='전체'?B.length:B.filter(b=>b[1]===c).length}</button>`).join('');
-$('bd').innerHTML=B.filter(b=>F==='전체'||b[1]===F).map(([d,c,t,x,im=[],ln=[]])=>`<details><summary><span>${c==='모집'?'학기별 모집':c==='언론'?'언론 속 학교':c}</span><span>${fd(d)}</span><b>${t}</b></summary><div class="bx">${x?`<p>${x}</p>`:''}${ln.length?`<div class="vl">${ln.map(([u,l])=>`<a class="btn p" href="${u}" target="_blank" rel="noopener">${l}</a>`).join('')}</div>`:''}${im.length?`<div class="ims">${im.map((n,i)=>`<img src="img/w/${n}.jpg" alt="${t} ${i+1}" loading="lazy">`).join('')}</div>`:''}</div></details>`).join('')};
+$('bd').innerHTML=B.filter(b=>F==='전체'||b[1]===F).map(([d,c,t,x,im=[],ln=[]])=>`<details><summary><span>${c==='모집'?'학기별 모집':c==='언론'?'언론 속 학교':c}</span><span>${fd(d)}</span><b>${t}</b></summary><div class="bx">${x?`<p>${x}</p>`:''}${ln.length?`<div class="vl">${ln.map(([u,l])=>`<a class="btn p" href="${u}" target="_blank" rel="noopener">${l}</a>`).join('')}</div>`:''}${im.length?`<div class="ims">${im.map((n,i)=>`<button type="button" class="zm" aria-label="${t} 사진 ${i+1} 크게 보기"><img src="img/w/${n}.jpg" alt="${t} ${i+1}" loading="lazy"></button>`).join('')}</div>`:''}</div></details>`).join('')};
 $('ft').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;F=b.dataset.c;bd();$('ft').querySelector('[aria-pressed=true]').focus()});bd();
 const b=$('size'),set=v=>{document.documentElement.classList.toggle('big',v);b.setAttribute('aria-pressed',v);b.textContent=v?'글자 보통':'글자 크게'};let v=false;try{v=localStorage.getItem('big')==='1'}catch{}set(v);b.addEventListener('click',()=>{v=!v;set(v);try{localStorage.setItem('big',v?'1':'0')}catch{}});
-}</script>
+}
+{const q=i=>document.getElementById(i),L=q('lb'),I=q('lbi'),S=q('lbs');let a=[],n=0,big=false,from=null;
+const mode=()=>{const tall=I.naturalHeight>I.naturalWidth*1.2;I.className=big?'big':tall?'wide':'fit';q('lbz').textContent=big?'원래대로':'더 크게'};
+const go=i=>{n=i;big=false;I.className='fit';I.src=a[n].src;I.alt=a[n].alt;q('lbn').textContent=a.length>1?`${n+1} / ${a.length}`:'';q('lbp').disabled=n===0;q('lbx').disabled=n===a.length-1;q('lbp').hidden=q('lbx').hidden=a.length<2;S.scrollTo(0,0)};
+I.addEventListener('load',mode);
+const zoom=(fx,fy)=>{big=!big;mode();if(big)S.scrollTo(fx*S.scrollWidth-S.clientWidth/2,fy*S.scrollHeight-S.clientHeight/2);else S.scrollTo(0,0)};
+I.addEventListener('click',e=>{const r=I.getBoundingClientRect();zoom((e.clientX-r.left)/r.width,(e.clientY-r.top)/r.height)});
+q('lbz').addEventListener('click',()=>{const tall=I.naturalHeight>I.naturalWidth*1.2;zoom(tall&&innerWidth<=600?.53:.5,tall?(S.scrollTop+S.clientHeight/2)/S.scrollHeight*(innerWidth<=600?.3:1):.5)});
+q('lbp').addEventListener('click',()=>n>0&&go(n-1));q('lbx').addEventListener('click',()=>n<a.length-1&&go(n+1));q('lbc').addEventListener('click',()=>L.close());
+L.addEventListener('keydown',e=>{if(big)return;if(e.key==='ArrowLeft'&&n>0)go(n-1);if(e.key==='ArrowRight'&&n<a.length-1)go(n+1)});
+L.addEventListener('close',()=>{document.documentElement.style.overflow='';from&&from.focus()});
+document.addEventListener('click',e=>{const b=e.target.closest('.zm');if(!b)return;from=b;a=[...(b.closest('.ims')||b.parentElement).querySelectorAll('.zm img')];document.documentElement.style.overflow='hidden';L.showModal();go(a.indexOf(b.querySelector('img')))});
+const o=document.querySelector('#org img');if(o){const b=document.createElement('button');b.type='button';b.className='zm';b.style.maxWidth='none';o.replaceWith(b);b.append(o);b.setAttribute('aria-label','조직도 크게 보기')}}
+</script>
 </body></html>
